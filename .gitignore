@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Compiled C/C++ extensions
+*.so
+*.dylib
+*.dll
+*.o
+
+# Virtual environments
+.venv

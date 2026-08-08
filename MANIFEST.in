@@ -1,0 +1,2 @@
+recursive-include src/string_utils *.c *.h
+recursive-include src/fixengine *.cpp *.h

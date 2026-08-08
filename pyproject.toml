@@ -1,0 +1,27 @@
+[project]
+name = "py-lib-with-c"
+version = "0.1.0"
+description = "A Python library with C/C++ extensions: string_utils (cffi) and fixengine (pybind11)"
+readme = "README.md"
+authors = [
+    { name = "fultonq", email = "daybreak528@msn.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "cffi>=2.1.1",
+]
+
+[project.scripts]
+py-lib-with-c = "py_lib_with_c:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel", "cffi>=2.1.1", "pybind11>=2.12"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
