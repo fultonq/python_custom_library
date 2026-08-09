@@ -1,7 +1,7 @@
 [project]
 name = "py-lib-with-c"
 version = "0.1.0"
-description = "A Python library with C/C++ extensions: string_utils (cffi) and fixengine (pybind11)"
+description = "A Python library with C/C++ extensions: string_utils (cffi), fixengine and ftpcomm (pybind11)"
 readme = "README.md"
 authors = [
     { name = "fultonq", email = "daybreak528@msn.com" }
